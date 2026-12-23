@@ -119,6 +119,7 @@ export const EVENTS = [
     date: '2027-02-06',
     time: '8:00 AM – 12:00 PM',
     location: 'Vista Ridge HS Library',
+    mark: 'vr',
     blurb: 'A practice round of competition before State CDC.',
   },
   {
