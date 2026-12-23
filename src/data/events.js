@@ -112,6 +112,16 @@ export const EVENTS = [
     blurb: 'Portal in through Minga during Ranger Time to check in for this meeting.',
   },
   {
+    id: 'mock-competition-2027-02-06',
+    title: 'Mock Competition',
+    shortTitle: 'Mock Competition',
+    tier: 'chapter',
+    date: '2027-02-06',
+    time: '8:00 AM – 12:00 PM',
+    location: 'Vista Ridge HS Library',
+    blurb: 'A practice round of competition before State CDC.',
+  },
+  {
     id: 'general-meeting-2027-02-17',
     title: 'General Meeting',
     shortTitle: 'General Meeting',
