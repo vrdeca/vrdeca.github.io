@@ -344,6 +344,11 @@ body > #marquee-root .marquee { margin-top: var(--nav-height); }
   position: absolute; inset: 0;
   background: linear-gradient(to top, rgba(10,10,11,0.95) 10%, rgba(10,10,11,0.15) 55%, rgba(10,10,11,0.5) 100%);
 }
+/* Bright photo cards (Get Involved ribbons): keep the dark base for the text,
+   but no darkening over the top of the photo. */
+.event-card--bright .event-card-scrim {
+  background: linear-gradient(to top, rgba(10,10,11,0.92) 10%, rgba(10,10,11,0.35) 38%, rgba(10,10,11,0) 62%);
+}
 
 .event-card-body {
   position: absolute;
