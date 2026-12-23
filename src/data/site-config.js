@@ -54,6 +54,7 @@ export const JAPAN_TRIP = {
 export const MARQUEE_ENABLED = true;
 
 export const MARQUEE_MESSAGES = [
+  'Mock Competition: Saturday, Feb 6, 8 AM-12 PM in the VRHS Library!',
   'State CDC is coming! Feb 25-27, Houston!',
 ];
 

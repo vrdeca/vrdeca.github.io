@@ -32,7 +32,7 @@ export function renderEventListRows(events) {
         <span class="day">${dayLabel}</span>
       </div>
       <div class="event-list-info">
-        <div class="event-list-tags"><span class="event-list-tag">${TIER_LABELS[ev.tier] || ev.tier}</span></div>
+        <div class="event-list-tags"><span class="event-list-tag tier-${ev.tier}">${TIER_LABELS[ev.tier] || ev.tier}</span></div>
         <h3>${ev.title}</h3>
         ${ev.blurb ? `<p style="color:var(--color-text-muted);margin-bottom:var(--space-3);">${ev.blurb}</p>` : ''}
         <div class="event-list-meta">

@@ -115,7 +115,7 @@ export const EVENTS = [
     id: 'mock-competition-2027-02-06',
     title: 'Mock Competition',
     shortTitle: 'Mock Competition',
-    tier: 'chapter',
+    tier: 'mock',
     date: '2027-02-06',
     time: '8:00 AM – 12:00 PM',
     location: 'Vista Ridge HS Library',
@@ -161,4 +161,5 @@ export const TIER_LABELS = {
   chapter: 'Chapter',
   leadership: 'Leadership',
   prep: 'Prep',
+  mock: 'Mock Comp',
 };

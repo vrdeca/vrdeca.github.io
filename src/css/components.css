@@ -489,6 +489,8 @@ body > #marquee-root .marquee { margin-top: var(--nav-height); }
   z-index: -1;
 }
 .event-list-row.mark-vr { border-color: rgba(203,26,38,0.35); }
+/* Mock Comp tag: solid red, the red twin of the featured rows' solid blue tag. */
+.event-list-tag.tier-mock { background: var(--color-brand); color: var(--color-white); }
 .event-list-row.mark-vr::before { background-image: url('/assets/images/vr-logo.png'); background-position: center; }
 
 @media (max-width: 600px) {
