@@ -54,8 +54,7 @@ export const JAPAN_TRIP = {
 export const MARQUEE_ENABLED = true;
 
 export const MARQUEE_MESSAGES = [
-  'Texas Two-Step: Friday, October 23 — bring cans for donations! Deadline is Monday, October 26.',
-  'Trunk or Treat: Wednesday, October 28.',
+  'State CDC is coming! Feb 25-27, Houston!',
 ];
 
 // import.meta.env.BASE_URL already ends in '/' (e.g. '/VistaRidgeDECA/' in
